@@ -1,0 +1,28 @@
+# Maven build folder
+/target/
+
+# Eclipse project files
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# IntelliJ
+*.iml
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Build artifacts
+*.jar
+*.war
+*.ear
